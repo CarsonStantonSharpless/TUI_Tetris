@@ -1,0 +1,3 @@
+# ignores python bytecode created while running the game
+__pycache__/
+*.py[cod]
